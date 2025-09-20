@@ -1,0 +1,695 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.position-relative{
+	position: relative;
+}
+.d-inline{
+	display: inline;
+}
+.mg-left{
+	margin-left: 20px;
+}
+.font-small{
+	font-size: 23px;
+}
+.d-inline-block{
+	display: inline-block;
+}
+.w-20{
+	width: 20px;
+}
+.text-deco-none{
+	text-decoration: none;
+}
+.m-top{
+	margin-top: 25px;
+}
+.height-100{
+
+}
+/* Sectiono one => Header + bg */
+.bg{
+	background: #fffefb;
+	position: relative;
+}
+.overlay{
+	background-color: rgba(0, 0, 0, 0.605);
+	width: 100%;
+	height: 100%;
+	position: absolute;
+}
+.agency .img-bg img{
+	height: 100vh;
+}
+.agency .img-bg{
+    height: 100vh;
+}
+.agency .header{
+	background-color: rgba(236, 189, 95, 0.735);
+	height: 50px;
+	color: white;
+}
+.agency .header{
+	position: fixed;
+	top:0;
+	z-index: 1;
+	width: 100%;
+}
+.agency .header .header-search{
+    float: left;
+    width: 50%;
+    height: inherit;
+}
+.agency .header .header-search .search-icon{
+	position: absolute;
+	top: 3px;
+    left: 5px;
+	color: black;
+}
+.agency .header .header-search .header-input{
+	border-radius: 25px;
+    border: none;
+    height: 25px;
+    width: 200px;
+    padding-left: 25px;
+}
+.agency .header .header-links{
+	float: right;
+	width: 50%;
+	text-align: right;
+}
+.agency .header .header-links li{
+    display: inline-block;
+	margin-left: 25px;
+	height: 50px;
+	color: white;
+}
+.agency .header .header-links li a{
+	text-decoration: none;
+	position: relative;
+}
+.agency .header .header-links li a::before{
+	content: "";
+	position: absolute;
+	width: 0%;
+	height: 2px;
+	background-color: rebeccapurple;
+	bottom: -6px;
+	transition: 0.5s;
+}
+.agency .header .header-links li a:hover::before{
+	width: 100%;
+}
+ .header-links li .small-links{
+    position: absolute;
+    background-color: rgb(229, 228, 228);
+    width: 10%;
+    right: 33px;
+    border-radius: 9px;
+    margin: 0px;
+    display: none;
+    padding: 15px;
+}
+.agency .header  .header-links .small-links li{
+	display: block;
+    text-align: left;
+    line-height: 33px;
+	height: 33px;
+    margin-left: 0px;
+}
+
+ .header-links li:hover .small-links {
+    display: block;  /* if you want it to show only on hover */
+}
+
+.container{
+    width: 95%;
+    margin: auto;
+    height: inherit;
+    line-height: 48px;
+}
+.agency .agency-center{
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	color: white;
+	text-align: center;
+	width: 60%;
+}
+.agency .agency-center h1{
+	text-transform: uppercase;
+	line-height: 100px;
+	font-size: 52px;
+}
+.agency .agency-center .btn{
+	padding: 15px;
+    border-radius: 10px;
+    margin: 10px 0px;
+	width: 125px; 
+	border: none;
+	font-size: medium;
+}
+.agency .agency-center .btn:hover{
+	opacity: 0.4;
+}
+.agency .agency-center .btn2{
+	background-color: rgba(236, 189, 95, 0.735);
+	color: white;
+}
+.agency .agency-center p{
+	margin-bottom: 5px;
+	color: rgba(255, 255, 255, 0.455);
+}
+/* Section two => Welcome to website  */
+
+.welcome .welcome-title,
+.featured .welcome-title,
+.offer .welcome-title,
+.choose .welcome-title,
+.pricing .welcome-title,
+.team .welcome-title,
+.recent-new .welcome-title{
+	width: 50%;
+	margin: auto;
+	padding-top: 50px;
+	text-align: center;
+	text-transform: capitalize;
+	font-size: 30px;
+}
+.welcome .welcome-title hr,
+.featured .welcome-title hr,
+.offer .welcome-title hr,
+.choose .welcome-title hr,
+.pricing .welcome-title hr,
+.team .welcome-title hr,
+.recent-new .welcome-title hr{
+	width: 15%;
+    text-align: center;
+    margin: auto;
+    margin-top: 10px;
+    border:  2px solid rgb(236, 189, 95);
+}
+.welcome .welcome-content .custom,
+.offer .offer-cards .offer-cards-top .offer-custom,
+.offer .offer-cards .offer-cards-bottom .offer-custom,
+.pricing .welcome-content .custom,
+.team  .welcome-content .custom,
+.recent-new .welcome-content .custom{
+	display: inline-block;
+	border: 1px solid rgb(236, 189, 95);
+	padding: 20px;
+	border-radius: 15px;
+	width: 30%;
+}
+.welcome .welcome-content .middle,
+.pricing .welcome-content .middle,
+.team .welcome-content .middle,
+.recent-new .welcome-content .middle{
+	margin: 0px 30px;
+}
+.welcome .welcome-content .custom .welcome-custom-m{
+	margin: 25px 0;
+}
+.welcome .welcome-content,
+.pricing .welcome-content,
+.team .welcome-content,
+.recent-new .welcome-content{ 
+	width: 95%;
+	margin: auto;
+	text-align: center;
+	margin-top:90px;
+	margin-bottom: 90px;
+}
+.welcome .welcome-content .custom{
+	position: relative;
+}
+.welcome .welcome-content .custom i,
+.offer .offer-cards .offer-custom i{
+	font-size: 35px;
+}
+.welcome .welcome-content .custom::before{
+	content: "";
+	background-color: rgba(236, 189, 95, 0.281);
+	position: absolute;
+	width:0% ;
+	height:0% ;
+	top: 0;
+	left: 0;
+	border-radius: 15px;
+	transition: .8s;
+	z-index: -1;
+}
+.welcome .welcome-content .custom:hover::before{
+	position: absolute;
+	width:100% ;
+	height:100% ;
+}
+.welcome .custom:hover h3{
+	color: rgb(255, 166, 0);
+}
+/* Section three => Feature */
+.featured, 
+.footer{
+    background-color: rgba(235, 206, 149, 0.77);
+    width: 100%;
+    height: 100vh;
+}
+.featured-middle{
+	margin: 0px 10px;
+}
+.featured-images,.offer-cards{
+	margin-top: 40px;
+}
+.featured-images .featured-images-top,
+.offer-cards .offer-cards-top{
+	width: 80%;
+	margin: auto;
+	text-align: center;
+	margin: 12px auto;
+}
+.featured-images .featured-images-bottom,
+.offer-cards .offer-cards-bottom{
+	width: 80%;
+	margin: auto;
+	text-align: center;
+	margin: 12px auto;
+}
+
+.featured-card-overlay{
+	padding-top: 45px;
+	color: rgb(179, 179, 179);
+	visibility: hidden;
+
+}
+.featured-card-overlay p{
+	color: white;
+	margin: 20px auto;
+
+}
+.featured-card-overlay h2{
+    font-family: 'FontAwesome';
+	letter-spacing: 2px;
+}
+.featured-card-overlay .bg-footer i{
+	width: 40px;
+    height: 30px;
+	border-radius: 12px;
+	line-height: 30px;
+	color: rgb(254, 165, 75);
+	background-color: white;
+	font-size: 19px;
+}
+.card{
+	width: 30%;
+	height: 203px;
+	display: inline-block;
+	position: relative;
+}
+
+.featured-images-top .card:hover .featured-card-overlay,
+.featured-images-bottom .card:hover .featured-card-overlay{
+	visibility: visible;
+}
+/* Section four => Offer */
+.offer-custom{
+	width: 352px;
+    height: 214px;
+	overflow: auto;
+	position: relative;
+}
+.offer-custom i{
+	float: left;
+}
+.offer-custom-inner{
+	display: inline-block;
+    text-align: left;
+	float: right;
+    width: 80%;
+	line-height: 1.5;
+	padding-left: 10px;
+}
+.offer-custom-inner p{
+	margin-top: 10px;
+}
+.offer-custom::before{
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	top: 0;
+	left: 0;
+	transition: .5s;
+}
+.offer-custom:hover::before{
+	background-color:  rgba(236, 189, 95, 0.281);
+	position: absolute;
+	width: 100%;
+	height: 100%;
+}
+.offer-custom:hover h3{
+	color: rgb(254, 165, 75);
+}
+/* Section five => Choose */
+.choose{
+    width: 75%;
+    margin: auto;
+	margin-bottom: 135px;
+	margin-top: 150px;
+}
+.choose .welcome-title{
+	text-align: left;
+	display: inline-block;
+	padding: 0px;
+	height: 515px;
+}
+.choose .welcome-title hr{
+	margin-left: 0px;
+}
+.choose .welcome-title p{
+	margin: 30px 0px;
+	font-size: 15px;
+	color: rgb(195, 195, 195);
+	text-transform: lowercase;
+}
+.choose .welcome-title .choose-links{
+	font-size: 16px;
+	color: rgba(128, 128, 128, 0.925);
+	list-style: none;
+}
+.choose .welcome-title .choose-links li{
+	margin-top: 30px;
+	position: relative;
+	margin-left: 16px;
+}
+.choose .welcome-title .choose-links li::before{
+	content: "✔";
+	position: absolute;
+	color: rgb(236, 189, 95);
+	left: -16px;
+}
+.choose .choose-image ol{
+	margin-top: 5px;
+	list-style-type: none;
+	text-align: center;
+}
+.choose .choose-image li{
+	display: inline-block;
+	width: 15px;
+    height: 15px;
+    background-color: #bcbcbc;
+    border-radius: 50%;
+}
+.choose .choose-image .choose-image-li{
+	background-color: rgb(236, 189, 95);
+}
+.choose .choose-image{
+	display: inline-block;
+	float: right;
+}
+.choose .choose-image li:hover{
+	background-color: rgb(236, 189, 95);
+}
+/* Section six=>  clients awards projects*/
+.clients,
+.marketing-content{
+	background-image: url(../imgs/6-imgs/Online-Quran-female-teacher-840x600.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-attachment: fixed;
+	height: 400px;
+	position: relative;
+}
+.clients{
+	margin: 90px auto;
+}
+.clients .overlay,
+.marketing-content .overlay{
+	height: 400px;
+}
+.clients .clients-icons{
+    padding-top: 150px;
+    text-align: center;
+    font-size: 13px;
+    color: rgb(236, 189, 95);
+}
+.clients-icons i{
+	font-size: 42px;
+    margin-bottom: 18px;
+}
+.clients .clients-icons .middle-left{
+	margin: 0px 200px;
+}
+.clients .clients-icons .middle-right{
+	margin-left: 200px;
+}
+/* Section seven => Pricing */
+
+.pricing .welcome-content  .custom{
+	width: 22%;
+	padding: 50px 65px;
+}
+.pricing .custom .pricing-btn{
+    margin-top: 20px;
+    padding: 10px 30px;
+    border-radius: 10px;
+    border: 1px solid rgb(236, 189, 95);
+    font-size: 17px;
+}
+.custom h3{
+	margin-bottom: 20px;
+}
+.pricing .pricing-contnet{
+	width: 120px;
+	height: 120px;
+	border: 1px solid rgb(236, 189, 95);
+	border-radius: 50%;
+	padding: 10px;
+	margin: auto;
+}
+.pricing-contnet .price{
+	font-size: 35px;
+	padding-top: 10px;
+}
+.pricing .custom .pricing-contnet p{
+	margin-top: 5px;
+}
+.pricing .custom .mg-top{
+	margin-top: 20px
+}
+.pricing .custom{
+	position: relative;
+}
+.pricing .custom .pricing-custom-under::before{
+	content: "";
+	background-color: rgba(236, 189, 95, 0.281);
+	position: absolute;
+	width:100% ;
+	height:0% ;
+	top: 0;
+	left: 0;
+	border-radius: 13px;
+	transition: .8s;
+}
+.pricing .custom .pricing-custom-under:hover::before{
+	position: absolute;
+	height:100% ;
+}
+.pricing .custom .pricing-custom-under:hover .pricing-contnet{
+	border: 3px solid rgb(236, 189, 95);
+}
+.pricing .custom .pricing-container-button{
+	position: relative;
+}
+/* Section eight => market content creator */
+.marketing-content{
+	background-image: url(../imgs/6-imgs/muslim-lady-wear-headphone-using-digital-tablet-talk-colleagues-about-sale-report-conference-video-call-while-working-from-home-kitchen_7861-3075.jpg);
+	margin: 90px auto;
+}
+.marketing-content .offer-cards-top{
+	width: 80%;
+	margin: auto;
+	text-align: center;
+	color:white;
+	padding-top: 115px;
+}
+.marketing-content .offer-cards-top .middle{
+	margin-left: 150px;
+}
+.marketing-content .offer-custom .offer-custom-inner{
+    text-align: left;
+    line-height: 1.2;
+	width: 100%;
+	padding: 13px 0px;
+	color: #faf0d8;
+}
+.market-custom-inner .marketing-img{
+	display: inline-block;
+	width: 100px;
+	height: 100px;
+	margin-right: 10px;
+	float: left;
+}
+.market-custom-inner .marketing-img img{
+	border-radius: 50%;
+}
+.market-custom-inner{
+	overflow: auto;
+}
+.market-custom-inner .marketing-names{
+    display: inline-block;
+    float: left;
+    width: 143px;
+    padding: 26px 0px;
+}
+.marketing-content .offer-custom:hover::before{
+	background-color: #fffefb00 ;
+}
+.market-custom-inner .marketing-names h3{
+	color: rgb(254, 165, 75);
+}
+.market-custom-inner .marketing-names p{
+	text-align: left;
+	margin: 10px 0px 0px 5px;
+	color: #ffffff;;
+}
+/* Section nine => team*/
+.team .custom{
+	background-color: wheat;
+	position: relative;
+}
+.team .team-images{
+	position: relative;
+}
+.team .team-images img{
+	display: block;
+}
+.team .team-images-icons{
+	position: absolute;
+	top: 0;
+	left: 0;
+	height: 100%;
+	width: 100%;
+	background-color: rgba(0, 0, 0, 0.453);
+	visibility: hidden;
+}
+.team .custom:hover .team-images-icons{
+	visibility: visible;
+}
+.team .team-images .team-images-icons a{
+	display: block;
+	width: 40px;
+	height: 40px;
+	background-color: #faf0d8;
+	line-height: 40px;
+	margin-left: auto;
+	font-size: 20px;
+}
+.team .custom::before{
+	content: "";
+	background-color: rgba(0, 0, 0, 0.207);
+	position: absolute;
+	width:100% ;
+	height:0%;
+	top: 0;
+	left: 0;
+	border-radius: 13px;
+	transition: .8s;
+	z-index: 3;
+}
+.team .custom:hover::before{
+	height:100% ;
+}
+.team .custom:hover h3{
+	color: white;
+}
+.team .custom:hover p{
+	color: rgba(148, 148, 148, 0.958);
+}
+/* Section ten => recent News */
+.recent-new .welcome-content{
+	width: 90%;
+}
+.recent-new .custom{
+	width: 28%;
+	margin: 0px;
+}
+.recent-new .recent-new-image{
+	position: relative;
+}
+.recent-new .recent-new-image img{
+	width: 280px;
+    height: 300px;
+    border-radius: 10px;
+}
+.recent-new .welcome-content .custom{
+	position: relative;
+}
+.recent-new .welcome-content .custom::before{
+	content: "";
+	background-color: rgba(236, 189, 95, 0.281);
+	position: absolute;
+	width:100% ;
+	height:0% ;
+	top: 0;
+	left: 0;
+	border-radius: 13px;
+	transition: .8s;
+	z-index: -1;
+}
+.recent-new .welcome-content .custom:hover::before{
+	position: absolute;
+	height:100% ;
+}
+.recent-new .welcome-content .custom:hover .recent-custom-title h3{
+	color: orange;
+}
+.recent-new .welcome-content .custom:hover .recent-custom-title p{
+	color: black;
+}
+.recent-new .recent-icons .recent-icons-contanier{
+	overflow: auto;
+	padding: 0px 5px;
+}
+.recent-new .recent-icons .recent-icons-contanier a{
+	float: left;
+	font-size: 17px;
+	margin-right: 3px;
+}
+.recent-new .recent-icons .recent-icons-contanier span{
+	font-size: 14px;
+}
+.recent-new .custom p{
+	color:#847e74;
+}
+/* Section eleven => footer  */
+
+.footer{
+	margin-top: 90px;
+	height: 350px;
+}
+.footer .footer-center{
+	width: 50%;
+	margin: auto;
+	text-align: center;
+    padding-top: 32px;
+}
+.footer .footer-img img{
+	border-radius: 10px;
+}
+.footer .footer-center .bg-footer{
+	margin: 10px 0px;
+}
+.bg-footer i{
+	color: white;
+    font-size: 24px;
+    border-radius: 50%;
+    background: rgb(231, 168, 44);
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+}

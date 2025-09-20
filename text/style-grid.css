@@ -1,0 +1,46 @@
+*{
+	margin: 0px;
+	padding: 0px;
+	box-sizing: border-box;
+}
+.parent{
+	display: grid;
+	/* column => width */
+	/* grid-template-columns: 30% 30% 30%; */
+	/* grid-template-columns: 60% 20% 20%; */
+	/* grid-template-columns: 25% 25% 25% 25%; */
+	/* بيشتغل علي عرض معين انت محدده  */
+	/* grid-template-columns: repeat(5,20%);  */
+	/*controls of width    --- fr -> fraction*/
+	grid-template-columns: 2fr 1fr 1fr ;
+	grid-template-columns: 1fr 4fr 1fr ;
+	grid-template-columns: 1fr 2fr 1fr 2fr 1fr;
+	/* بيشغل العرض بتاعك بالكامل */
+	grid-template-columns: repeat(4, 1fr);
+
+	/* row =>  height بيقسم الصفوف*/
+	/* grid-template-rows: 200px 100px 50px; */
+	
+	/* ثلاث صفوف كل واحد 200 */
+	grid-template-rows: repeat(3, 200px);
+	/*   عايز الارتفاع علي قد الاكلام المكتوب يبدء ب 200 */
+	grid-auto-rows: minmax(200px, auto );
+
+	/* لو عايز اعمل مسافة بين الاعمدة ؟! */
+	grid-column-gap: 10px;
+	/* لو عايز اعمل مسافة بين الصفوف ؟! */
+	grid-row-gap: 20px;
+	/* مسافة بين الصفوف و الأعمدة  */
+	grid-gap: 10px 30px;
+
+	gap: 11px;
+}
+.div1{
+	background-color: aqua;
+	margin: 5px 0px;
+	padding: 30px;
+}
+.diff{
+	grid-column-start: 1;
+	grid-column-end: 2;
+}

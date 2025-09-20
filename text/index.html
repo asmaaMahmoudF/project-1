@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!-- DOCTYPE => it means we work with HTML5 -->
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<style>
+		/* General styles for all progress bars */
+		input:required{
+			background-color: coral;
+		}
+		input:optional{
+			background-color: greenyellow;
+		}
+	</style>
+</head>
+<body>
+	<progress value="70" max="100"></progress>
+	<!-- already take the orders -->
+	<input type="reset">
+	<input type="submit">
+<!-- Color palet => coolors.co/palettes/trending -->
+
+	<input type="button" value="reset">
+	<input type="button" value="submit">
+
+	<button>Submit</button>
+	<button>Reset</button>
+
+	<!-- HTML5 -->
+	 <!-- type :hidden is first to work -->
+	<input type="hidden"  type="image" src="../imgs/background/Leonardo_Vision_XL_Create_an_image_of_an_8yearold_Arab_Muslim_2-1.jpg">
+	<!-- HTML4 -->
+	 <img src="../imgs/" alt="">
+	<!-- ------------------------------------------------------ -->
+
+
+	<!-- how to make the input : required -->
+	 <input type="text" required>
+	
+	<!-- to upload one file -->
+	 <input type="file"> 
+	
+	<!-- to upload files -->
+	 <input type="file" multiple>
+
+	<!-- to read only readonly/ disable-->
+	<input type="text" value="Pay attention!!" readonly> 
+	<input type="text" value="Pay attention!!" disabled>
+	<!-- difference readonly/ disable => focus -->
+	<!-- readonly=> you can focus -->
+	
+	<input type="text" value="HTML5" size="100">
+	 <!--size = 100 Letters  -->
+	
+	<!-- W3School -->
+	 <form action="/action.php" autocomplete=""></form>
+	 <!-- بيتظهر في القتراح لما تدخل تاني  -->
+	
+	 <!-- 1-novalidate has to two jobs??? -->
+	<form action="/action.php" novalidate></form>
+	<!-- what is the difference br & wbr ????? -->
+	<wbr></wbr> <br>
+
+	<input type="password" minlength="8" maxlength="16">
+
+	<form action="">
+		<label for=""></label>
+		<input type="text" autofocus><br>
+	</form>
+	<form action="">
+		<input list="browsers" name="browser">
+		<!-- بتسهل عليا دخلو على data -->
+		<datalist id="browsers">
+			<option value="Edge">
+			<option value="fireFox">
+			<option value="Chrome"></option>
+			<option value="opera"></option>
+			<option value="google"></option>
+		</datalist>
+		
+		<!-- formautofocus == autofocus -->
+		<!-- formmethod == method -->
+		<input type="submit" formaction="">
+		
+		<!-- get: هيجيب الداتا و يحطها في url -->
+		<form action="" method="get"></form>
+		<!-- post: مش بيظهر البيانات في url -->
+		<form action="" method="post"></form>
+	</form>
+
+	<!-- self closing tag: 1- .. 2-.. 3... 7-source -->
+	<video width="480px" controls>
+		<source src="video/mov.mp4"  type="video/mp4" />
+		<!-- to old browsers : ogg for audio/video-->
+		<source src="video/mov.ogg"  type="video/ogg" />
+	</video>
+	<audio width="150px" controls>
+		<source src="audios/mov.mp3" type="audio/mp3" />
+	</audio>
+	<!-- Entities: &nbsp; => one space &copy; &gt; &lt;-->
+	 <h2>Asmaa           &nbsp;              mahmoud</h2>
+	<!-- &copy; copy write -->
+</body>
+</html>
