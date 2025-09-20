@@ -91,13 +91,14 @@
 .agency .header .header-links li a{
 	text-decoration: none;
 	position: relative;
+	color: white;
 }
 .agency .header .header-links li a::before{
 	content: "";
 	position: absolute;
 	width: 0%;
 	height: 2px;
-	background-color: rebeccapurple;
+	background-color: white;
 	bottom: -6px;
 	transition: 0.5s;
 }
@@ -106,13 +107,16 @@
 }
  .header-links li .small-links{
     position: absolute;
-    background-color: rgb(229, 228, 228);
+    background-color: rgba(236, 189, 95, 0.735);
     width: 10%;
+	/* top:0; */
     right: 33px;
     border-radius: 9px;
+	top:50px;
     margin: 0px;
     display: none;
     padding: 15px;
+	border: 1px solid rgb(0, 0, 0);
 }
 .agency .header  .header-links .small-links li{
 	display: block;
@@ -232,9 +236,13 @@
 .offer .offer-cards .offer-custom i{
 	font-size: 35px;
 }
+.welcome .welcome-content .custom  a,
+.offer .offer-cards .offer-custom  a{
+	color: rgb(107, 102, 102);
+}
 .welcome .welcome-content .custom::before{
 	content: "";
-	background-color: rgba(236, 189, 95, 0.281);
+	background-color: rgba(236, 189, 95, 0.181);
 	position: absolute;
 	width:0% ;
 	height:0% ;
@@ -250,12 +258,12 @@
 	height:100% ;
 }
 .welcome .custom:hover h3{
-	color: rgb(255, 166, 0);
+	color: rgb(252, 189, 72);
 }
 /* Section three => Feature */
 .featured, 
 .footer{
-    background-color: rgba(235, 206, 149, 0.77);
+    background-color: rgba(236, 189, 95, 0.235);
     width: 100%;
     height: 100vh;
 }
@@ -300,7 +308,7 @@
     height: 30px;
 	border-radius: 12px;
 	line-height: 30px;
-	color: rgb(254, 165, 75);
+	color: rgb(49, 49, 250);
 	background-color: white;
 	font-size: 19px;
 }
@@ -524,8 +532,9 @@
     text-align: left;
     line-height: 1.2;
 	width: 100%;
-	padding: 13px 0px;
-	color: #faf0d8;
+	padding: -1px 0px;
+	color: rgb(236, 189, 95);
+	word-spacing: 3px;
 }
 .market-custom-inner .marketing-img{
 	display: inline-block;
@@ -550,7 +559,7 @@
 	background-color: #fffefb00 ;
 }
 .market-custom-inner .marketing-names h3{
-	color: rgb(254, 165, 75);
+	color: rgb(236, 189, 95)
 }
 .market-custom-inner .marketing-names p{
 	text-align: left;
@@ -564,6 +573,7 @@
 }
 .team .team-images{
 	position: relative;
+	height: 200px;
 }
 .team .team-images img{
 	display: block;
@@ -641,6 +651,11 @@
 	transition: .8s;
 	z-index: -1;
 }
+.recent-icons a
+{color: rgb(49, 49, 250);}
+.recent-new .custom .recent-read a{
+	color:rgb(49, 49, 250);
+}
 .recent-new .welcome-content .custom:hover::before{
 	position: absolute;
 	height:100% ;
@@ -650,6 +665,10 @@
 }
 .recent-new .welcome-content .custom:hover .recent-custom-title p{
 	color: black;
+}
+.recent-new .welcome-content .custom .recent-custom-title p{
+	word-spacing: 3px;
+	letter-spacing: 2px;
 }
 .recent-new .recent-icons .recent-icons-contanier{
 	overflow: auto;
